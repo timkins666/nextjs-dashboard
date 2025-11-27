@@ -102,6 +102,7 @@ async function seedRevenue() {
 }
 
 export async function GET() {
+  return Response.json({ message: 'Database already seeded' });
   try {
     const result = await sql.begin((sql) => [
       seedUsers(),
